@@ -1,0 +1,168 @@
+I> Programming Language @2025
+V.0.3
+
+$std_io;
+$std_any;
+
+void hello(str: Name); {
+      std_io.out "Hello, " + Name + "!";
+}
+int add(int: numone, int: numtwo); { return numone + numtwo; }
+
+//local defines the variable in local scope, outside variables with the same name as a local variable are accessed with ::name
+
+hello("World");
+std_io.out "\n";
+str: name = std_io.in "Enter your name: ";
+std_io.out "\n";
+hello(name);
+
+//Types:
+int: num = 1;
+float: dec = 1.1;
+str: text = "a";
+bool: is = False;
+int[]: intlist = [1,2,3,4];
+float[]: declist = [1.1,2.2];
+str[]: textlist = ["a"];
+bool[]: islist = [False, True];
+
+std_any.any: all = 1; //this uses the any standard module
+std_any.any[]: alllist = [1,False];
+
+if num < 1; {
+      std_io.out "num is less than 1!";
+} elif num > 1; {
+      std_io.out "num is greater than 1!";
+} else; {
+      std_io.out "num is 1!";
+}
+
+for (int:i = 1, i < 5, i+1); {
+      std_io.out i;
+}
+
+while num << 1 < 10; { //the << operator is a bitwise shift left
+      num = num+1;
+      std_io.out num;
+}
+
+// Operators:
+/*
++ Addition
+- Subtraction
+/ Division
+* Multiply
+** Exponentiation
+-/ Integer division
+% Modulo
+|| Or
+&& And
+^ Xor
+! Not
+>> Bitwise shift right
+<< Bitwise shift left
+== Equal to
+< Less than
+> Greater than
+*/
+//The /* and */ are multi-line comments
+
+$std_io as io;
+//RENAMING
+
+io.out type(num, int); //prints if the num variable is an int. in this case it outputs True
+
+try; {
+} except Exception; {
+} except Exception as e; {
+} else; {
+} finally; {
+}
+// Errors:
+/*
+ExpressionError
+ValueError
+std_any.AnyError
+
++ raise Exception message
+*/
+
+//List functions
+//list + value adds a value to a list
+//list - value removes the first appearance of a value in a list
+//list[index] 0-based indexing + modulo
+//list[index] = value Reassignment of a list value
+
+//I< library manager. .ilt
+/*
+commands are defined with
+name = syntax;
+
+type name; {...}
+
+there are 2 new types, type and error
+
+syntax has 3 types
+"quotes"
+<type:value>
+{if statement}
+'' 0 or more
+and [optional]
+
+exec "path"      runs a c/cpp/rs file based on extension. does return a value
+locate "file name"     finds a file in the same folder with file name, does return a filepath
+*/
+
+int[] range(int: start, int: end); {
+    local int[]: returnlist = [];
+    for (int:i=0, i<end-start, i+1); {
+        returnlist = returnlist + start+i;
+    }
+    return returnlist;
+}
+
+
+
+
+
+
+
+ILT SYNTAX
+
+here is the function definition in Ilt syntax:
+function = <return_type> " " <name> "(" [ <param> { "," <param> } ] ")"
+param    = <type> ":" <name>
+
+
+Structs
+
+struct Character; {
+    //variables defined in the lowest layer are accessible through creation
+    str: name;
+    int: age;
+    obj: description;
+    void say_age(); {
+        io.out "My age is " + self.age + ".\n";
+    }
+    void greet(str: person); {
+        io.out "Hello " + person + "! I am " + self.name + ".\n";
+    }
+    void describe(); {
+        io.out self.description;
+    }
+}
+
+struct Desc; {
+    str: desc;
+    str describe(); {
+        return self.desc;
+    } 
+}
+
+obj: Alice = Character("Alice", 23, Desc("I am Alice").describe());
+Alice.say_age();
+Alice.greet("User");
+Alice.describe();
+Alice.age = 24;
+Alice.name = "Alice LastName";

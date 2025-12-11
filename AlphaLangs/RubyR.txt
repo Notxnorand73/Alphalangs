@@ -1,0 +1,167 @@
+RubyR
+puts
+print
+if
+elsif
+else
+end
+while … do
+def
+class
+module
+return
+random
+.foreach
+.length
+.to_i
+.to_s
+.to_f
+.split
+for
+a = b
++ - % /* **
+== < > >= =<
+and
+or
+not
+begin #try
+rescue #except
+$global
+[]
+{
+‘A’ => 1
+}
+#
+nil
+type()
+alltypes()
+move object(s) x y
+rotate object(s) theta
+scale object(s) x y
+.color()
+.collision()
+.colliding()
+.width
+.height
+.outlinecolor
+.outlinewidth
+.rotation
+.collisionenabled 
+keypressed()
+create
+file
+circle(size color outlinecolor outlinewidth x y rotation collision)
+square(size color outlinecolor outlinewidth x y rotation collision)
+triangle(point1, point2, point3 color outlinecolor outlinewidth rotation collision)
+polygon(points color outlinecolor outlinewidth rotation collision)
+line(point1, point2 color width rotation collision)
+BEGIN= 
+multiline
+comments
+=END
+time()
+sleep
+font()
+text(text size color outlinecolor outlinewidth x y rotation)
+sound()
+ closegame()
+\n
+\v[]
+\c(r, g, b)
+clear()
+
+Simplified regular expressions:
+normal regular expression: [/^[-+]?\d*\.?\d+$/]
+simplified: sc:[:+,-:]:op:is:[:int:any]:lit:[:.:]:is:[:int:+1]:ec
+
+
+errors:
+ZeroDivisionError
+IndexError
+TypeError
+ConcatenationError
+FileError
+SoundError
+
+
+keys:
+‘newl’
+‘A.left’
+‘A.right’
+‘A.up’
+‘A.down’
+‘charrem’
+‘control’
+‘ralt’
+‘lalt’
+‘function’
+‘rshift’
+‘lshift’
+‘capslock’
+‘tab’
+‘rcmd’
+‘lcmd’
+‘f1’
+‘f2’
+‘f3’
+‘f4’
+‘f5’
+‘f6’
+‘f7’
+‘f8’
+‘f9’
+‘f10’
+‘f11’
+‘f12’
+‘enter’
+‘tilde’
+‘minus’
+‘plus’
+‘lbrace’
+‘rbrace’ 
+‘vertbar’
+‘colon’
+‘quote’
+‘lthan’
+‘gthan’
+‘question’
+‘1’
+‘2’
+‘3’
+‘4’
+‘5’
+‘6’
+‘7’
+‘8’
+‘9’
+‘0’
+‘Q’
+‘W’
+‘E’
+‘R’
+‘T’
+‘Y’
+‘U’
+‘I’
+‘O’
+‘P’
+‘A’
+‘S’
+‘D’
+‘F’
+‘G’
+‘H’
+‘J’
+‘K’
+‘L’
+‘Z’
+‘X’
+‘C’
+‘V’
+‘B’
+‘N’
+‘M’
+uni(code)
+mousepos() #returns a list [x, y]
+mousebutton() #returns either 1 0 or -1
+scroll() #returns 1 0 or -1

@@ -1,0 +1,51 @@
+Aline — A fast efficient compiled keyword heavy language.
+
+program
+    //code goes here
+end;
+
+int main()
+    return 0;
+end;
+
+//function
+returntype name(params)
+    
+end //params are type: name, type: name...
+name(params)
+
+print();
+input();
+readline();
+
+str
+int
+doub
+bool
+
+type var = val;
+type const var = val;
+
+var = newval;
+
+if (1>2)
+    void
+else
+    void
+end
+
+while (cond)
+    void
+end
+
+for (i=1, i<10, i++)
+    void
+end
+
+clear();
+
+//+ - / * // (integer div) ** (exponent) % (modulo) & (and) | (or) ^ (xor) ! (not) == (equal) =< => < > !=
+
+open(file)
+    
+end

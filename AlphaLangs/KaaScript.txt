@@ -1,0 +1,105 @@
+KaaScript(.ks)
+
+KaaScript is a turing complete language designed by Kasae Kushe in 2768 as a successor to KaaCode 2725 designed for simplicity to write programs in syte based memory for the ARAE-2 operating system.
+
+
+Command	Command	ID
+Start	Kaa	000
+End	Nikka	001
+Loop	Ne-ash {	010
+While	Ne-ash us ___ {	011
+End-control	}	012
+If	Us ____ {	013
+Else	Ni-us {	014
+Elif	Ni-us ____ {	015
+Break	Anes	020
+Wait	Zezuza{}	002
+Variable	Gusheik mima {}	003
+Print	Kakae{}	005
+List	Gusheik gusheik mima {}	004
+Add	Us	100
+Subtract	Nius	101
+Multiply	Usus	102
+Divide	Niusus	103
+String	kakaemima{}	201
+Float	Mima{}	202
+Function	Gusheik Gusheik _____ {	300
+Input	Gap{}	203
+____[n](object n of ____)	Gusheik{}	104
+Comment	-{}-	
+Clear console	Nigusheikau	555
+Equal	=	204
+
+0	Miku
+1	Maku
+2	Maru
+3	Masu
+4	Mavu
+5	Manu
+6	Mimakumiku
+35	Mimanumanu
+36	Mumakumikumiku
+216	Memakumikumikumiku
+
+
+Examples:
+Start n’ End
+Kaa
+“Program goes here”
+Nikka
+
+Variables and Lists
+Kaa
+Gusheik mima {name: value}
+Gusheik gusheik mima {one: 1, two: 2, three: 3}
+Nikka
+
+Input and output -{+Comments}-
+Kaa
+Gap{} -{takes in input but doesn’t save it}-
+Gusheik mima {var: gap{}} -{takes in input and saves it}-
+Nigusheikao -{clears console}-
+Kakae{“hello world”} -{outputs predetermined string}-
+Nikka
+
+Types
+Kaa
+Gusheik mima {text: “hello world”}
+Kakae{Kakaemima{text}} -{prints if is a string}-
+Kakae{mima{text}} -{prints if its a number}-
+Nikka
+
+Functions
+Gusheik gusheik Name: Parameters {
+Code
+} -{functions are defined outside of code}-
+Kaa
+…
+
+Control flow
+Ne-ash {
+runs code infinitely
+}
+Ne-ash us <condition> {
+Runs code until <condition> is false
+}
+Us <condition> {
+Runs code once if condition is true
+}
+Ni-us <condition> {
+Runs code if the previous if/elif is false and the condition is true
+Ni-us {
+runs code if the previous if/elif is false
+}
+Anes -{breaks out of a loop}-
+
+Properties
+Us -{addition}-
+Nius -{subtract}-
+Usus -{multiply}-
+Niusus -{divide}-
+Gusheik{list/variable/text/number: n} -{takes the n digit of a list/variable/text/number}-
+= -{outputs true if both sides are equal}-
+
+Other
+Zezuza{n} -{waits n amount of seconds}-

@@ -1,0 +1,64 @@
+GO-SCRIPT
+
+GO-SCRIPT is a turing complete language designed by Go- in 2775 designed for convenience to write programs in syte based memory for the GO- handheld.
+
+Command	Command
+Button(x, y, width, height, color, name)	UaeianuGusheusa{x, y, width, height, color, name}
+On button(name) pressed	Uaeianu{name}
+Draw sprite(x, y)	Kakae
+Draw line(x1, y1, x2, y2, radius, color)	KakaeMimamima{x1, y1, x2, y2, radius, color}
+Draw dot(x, y, radius, color)	KakaeMima({x, y, radius, color}
+If	Us <> {
+  Code
+}
+Else	Nius {
+  Code
+}
+Elif	Nius <> {
+  Code
+}
+While	Ne-ash <> {
+  Code
+}
+Forever	Ne-ash {
+  Code
+}
+Variable/list	Mima name = value/{list}
+Play note () for () beats	kakae {note: length}
+Add	Us
+Subtract	Nius
+Multiply	Usus
+Divide	Niusus
+Exponent	Ususus
+Equals	=
+Clear screen(including buttons)	Nigusheikau
+Function	Gusheik Name: Parameters {
+  Code
+l
+Call	Function name{parameters}
+Operation	Kakae {num1 op num2 = output}
+List add	Gusheik{list} us {}
+Input(dynamic)	Gap{}
+Break	Anes
+Wait n seconds	Zezuza{n}
+
+Infared	Resu
+Red	Uka
+Yellow	Narau
+Blue	Asure
+Green	Veder
+White	Vanku
+Black	Nigre
+Ultraviolet	Viu
+
+0	Miku
+1	Maku
+2	Maru
+3	Masu
+4	Mavu
+5	Manu
+6	Mimakumiku
+35	Mimanumanu
+36	Mumakumikumiku
+216	Memakumikumikumiku
+1296	Mimimakumikumikumikumiku

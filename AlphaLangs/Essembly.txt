@@ -1,0 +1,59 @@
+Essembly
+
+;hello world program
+
+section .vars
+    lbl "Hello, World!" as msg
+section .scope
+    global _start
+_start:
+    mov cr1, $1 ;print
+    mov cr2, $13 ;len
+    sys cr1, cr2, %msg
+    mov cr1, $0
+    sys cr1
+
+;counter program
+
+section .vars
+    lbl $0 as count
+    lbl $1 as loopstart
+    lbl $6 as loopend
+section .scope
+    global _start
+_start:
+    mov cr1, $1 ;print
+    if geq count, $9:
+        jmp %loopend
+    set count, add count, $1
+    sys cr1, cr1, %count
+    jmp %loopstart
+    mov cr1, $0
+    sys cr1
+
+; function
+
+section .vars
+    lbl $15 as startingval
+section .scope
+    global _start
+    global double
+_start:
+    set %startingval, mul %startingval, $5 ;75
+    push $3
+    call divide
+    mov cr1, $1
+    mov cr2, $13
+    sys cr1, cr2, %startingval
+    mov cr1, $0
+    sys cr1
+divide:
+    set %startingval, div %startingval, pull
+
+SYS	ID
+Halt	0
+Print len val	1
+Readchar	2
+Readline	3
+Clear	4
+Pause dur	5

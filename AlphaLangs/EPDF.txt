@@ -1,0 +1,82 @@
+EDPF (Execution Processes of Data Transform)
+1 #int
+1.1 #float
+"Hello" #str
+TRUE #bool
+1+2i #comp
+
+#*Operqtors:
++ Addition
+- Subtraction
+* Multiplication
+/ Division
+// Integer division
+** Exponent
+% Modulo
+& And
+| Or
+! Not
+^ Xor
+() Grouping
+== Equality
+>= Greater than or equal to
+<= Less than or equal to
+< Less than
+> Greater than
+!= Inequality
+*#
+
+#Variable declaration
+type: name = value #Type can be blank for dynamic
+#Variable assignment
+name = value
+#List
+[value]
+#Map
+[key:value]
+
+if cond {
+
+} elif cond {
+
+} else {
+
+}
+
+open(file) as f {
+    data = readlines(file)
+}
+
+for var in length {
+
+}
+
+while cond {
+
+}
+
+print()
+
+try {
+
+} except Exception {
+
+} except as e {
+
+} else {
+
+} finally {
+
+}
+
+list.filter(value) #returns the objects with the same value in a list
+list.sieve(value) #returns the objects with the same value in a list including capitalization differences
+list.append(value)
+list.pop()
+list.remove(value) #removes the first instance of value
+list.index(value) #returns the index of the first instance of value
+list.length()
+list.inject(value, index) #injects a value at index
+list.wash(value) #removes all instances of value
+
+#regex is also allowed

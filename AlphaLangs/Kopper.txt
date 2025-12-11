@@ -1,0 +1,131 @@
+Kopper
+@index {
+    *page {
+        lang="en";
+        meta {
+            charset="UTF-8";
+            title="Kopper website";
+        };
+        head = header(1, "Hello, World!");
+        head {
+           color: #F00;
+        };
+        button = button("About page")
+    };
+    *core {
+        include wait from time;
+        button.onclick = @about;
+        wait(10);
+        head {
+            content: "Hello"
+            color: #F00;
+        };
+        par = p("Test paragraph");
+        par {
+            color: #00F;
+        };
+    };
+};
+@about {
+    *page {
+        lang="en";
+        meta {
+            charset="UTF-8";
+            title="About Page";
+        };
+        header(1, "About Kopper");
+        list("ul", ["Kopper is a DSL for programming entire websites in 1 page", "Koppers syntax is easy to grasp"]);
+    };
+    *core {
+    };
+};
+
+*name { //can be called by any inside block that isn't an *page, *name.var
+    var = val;
+}
+...
+@index {
+    *page {
+        lang="";
+        meta {
+            charset="";
+            title="";
+        };
+    }
+    *core {
+        
+    }
+    *name {
+        
+    }
+    *name {
+        
+    }
+...
+}
+@page {
+    *page {
+        lang="";
+        meta {
+            charset="";
+            title="";
+        };
+    }
+    *core {
+        
+    }
+    *name {
+        
+    }
+    *name {
+        
+    }
+...
+}
+...
+//inside pages besides *page and *core can be called with *name
+
+
+Kopper KJS API Definition
+The KJS environment provides access to the following global objects, modules, and functions within the *core scope: 
+
+1. Element References (DOM Access)
+All elements defined in the *page block with an assignment (e.g., button = button(...)) are available as variables in the *core block.
+elementHandle.onclick = @pageReference;
+Attaches an event listener that navigates or switches the view to the specified page reference (e.g., @about). This handles the routing logic automatically.
+elementHandle.property = value;
+Allows direct manipulation of standard HTML element properties (e.g., button.content = "New Text";).
+elementHandle { property: value; ... };
+A unique Kopper syntax for applying CSS styles or changing specific content properties declaratively within KJS (e.g., par { color: #00F; };). 
+
+2. Built-in Modules
+KJS uses an include <function> from <module> syntax to import utility functions.
+
+time Module
+Provides time-related asynchronous operations. 
+wait(seconds);
+A function that pauses the execution of the subsequent KJS commands within the current sequential block for the specified duration (e.g., wait(1); waits one second). This likely works asynchronously under the hood.
+
+Console Module
+A standard module for logging and debugging.
+include log from Console;
+log(message, ...);
+Outputs messages to the developer console for debugging purposes.
+Server module
+A standard module for saving and retrieving server side data.
+include Server;
+save(data, name);
+get(name);
+
+3. Global Functions
+These functions are available globally without needing an include statement. 
+navigate(@pageReference, data?);
+Manually triggers navigation to a different @page block, offering more control than element.onclick. An optional data object can be passed to the next page. which is accessible with nav[]
+fetch(url, options?);
+Performs network requests (API calls) to retrieve data from external services. This returns a promise-like object in KJS.
+
+4. Cookies
+cookie(data);
+Manually append cookies to a users browser
+retrieve(data);
+Manually retrieve cookies from the user, returns [] if none found

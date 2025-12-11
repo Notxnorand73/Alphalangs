@@ -1,0 +1,44 @@
+Vscript
+Vscript is a turing complete language designed by ObjectV in 2835 designed for  easy operation to write programs in syte based memory for the ARAE-3 operating system.
+
+Command	Command
+Variable	Name = value
+Comment	-text-
+Add	Us
+Subtract	Nius
+Multiply	Usus
+Divide	Niusus
+Equals	=
+Jump	E
+Function	Kakere Name: parameter(s) {
+  Code
+}
+If	Us-mima {
+  Code
+}
+While	Ne-ash {
+  Code
+}
+Inf loop	Ne-ash {
+  Code
+}
+Break	Anes
+Item at index N of ____	{Mima: N}_____
+Write	Kakae{“text” or N+U+M+B+E+R or Variable}
+Clear	
+Read input(dynamic)	Gap{“optional text”}
+Wait	Zezuza
+Draw dot(x, y)	KakaeMima{x, y}
+
+0	Miku
+1	Maku
+2	Maru
+3	Masu
+4	Mavu
+5	Manu
+6	Mimakumiku
+35	Mimanumanu
+36	Mumakumikumiku
+216	Memakumikumikumiku
+1296	Mimimakumikumikumikumiku
+

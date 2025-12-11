@@ -1,0 +1,31 @@
+Camarine
+p<cam>
+  !<>"Camarine program, p<> is program"/!<>
+/p<cam>
+
+if<cond>
+  
+/if<>
+
+while<cond>
+
+/while<>
+
+print<text>
+!<>"Concatenation is + for similar types, str to bool and int to float. convert types with str<>, int<> float<>"/!<>
+input<>
+
+var<name=value>
+!<>"there are [] lists and {key; val} maps. this also reassigns"/!<>
+
+for<i=1, i<=10, i++>
+
+/for<>
+
+for<i, list>
+
+/for<>
+
+for<num>
+
+/for<>

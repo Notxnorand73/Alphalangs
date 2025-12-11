@@ -1,0 +1,216 @@
+N256assembly
+LDI r1 value
+MOV r1 r2
+LGA r1 r2 r3 //logical and
+LGO r1 r2 r3 //logical or
+LGN r1 r2 //logical not
+MAD r1 r2 r3 //mathematical addition
+MSU r1 r2 r3 //mathematical subtraction
+MMU r1 r2 r3 //mathematical multiplication
+MDI r1 r2 r3 //mathematical division
+JMP value
+IFC condition
+
+ENI //ends if condition
+HLT
+EQL //equal
+LST //less than
+GRT //greater than
+NEQ //not equal
+NLT //not less than
+NGT //not greater than
+PRT r1 //prints the binary or r1
+PAC r1 //prints the value as ascii character
+INP r1 //waits for input from user
+FUC name
+PAR (a b c d) //parameters
+
+ENF //ends function definition
+CAL name (a b c d)
+PUS r1 //adds r1 to the stack
+POP r1 //removes the last object from a stack and stores it in r1
+RED r1//reads a value from the stack without removing it
+
+SYS //gets an input from the system
+
+
+
+
+
+NCode
+
+Commands
+
+Base functions:
+func _start {
+//code that runs on program start
+}
+func _var {
+//mutable variables and lists go here, cant be define in another functions
+}
+func _const {
+//immutable variables and lists go here, cant be defined in another function
+}
+
+I/O:
+input() //pauses execution until given an input
+key() //returns the key pressed on the keyboard at the time of execution
+print() //prints a value on the selected line
+printnl() //prints a value and makes a new line
+clear() //clears the terminal
+
+Control flow:
+if () {
+//runs enclosed code if the condition inside "()" is true
+}
+elif () {
+//runs enclosed code if the condition inside "()" is true and the previous if is false
+}
+else {
+//runs enclosed code if the previous if is false
+}
+break
+repeat (n)(iteration variable(can be a already defined variable of just the letter I)) {
+//repeats a code a N amount of time
+}
+while () {
+//runs code until the condition inside () is false
+}
+
+Types:
+str() //string
+int() //integer
+flo() //float
+bol() //Boolean value of "True" or "False"
+//these can convert something to a type but isn't strictly necessary 
+type()
+type.all() //returns every type that something could be. an integer can be a float, integer, and string. a "12" string can be an integer, string, and float
+.lower
+.upper
+.split(text) //seperates a thing by every text
+
+Functions:
+func ___ (parameters){
+
+}
+// defines a function that cant start with "_"
+
+call ___() //calls a function
+
+Variables/Lists:
+var (name: value) //defines a variable
+list (name: []) //defines a list/dictionary
+assiv (var: new value) //changes the value of a variable
+assil (list: new list) //changes the contents of a list
+ladd (list: name(optional value)) //adds something to a list
+lrem (list: index removed) //removes object at index of a list
+lrep (list: index, name(optional value)) //replaces an object in a list
+swal(list: index1, index2) //swaps 2 indexes
+get (list/variable: index) //gets object at index of a list or variable DOES NOT GET THE WHOLE VARIABLE/LIST
+list/variable[a...b] //gets the indexes, can have 1 index or the range of index a...b
+
+Operations:
+Boolean:
+and(a, b)
+or(a, b)
+not(a)
+
+Mathematics:
++- / * ** = < >
+
+Other:
+len()
+
+Errors:
+"Error: expected ____ at line ____. found nothing"
+"Error: command ____ not found, did you mean ____, ____, or ____?. line ____"
+"Error: type ____ cant combine with type ____. line ____"
+"Error: index not in range. line ____"
+"Error: library ____ not found. line ____"
+
+Other:
+//only in Ncode_library_manager
+runCfile(datapath) //runs a C file
+openfile(datapath) //opens a file
+export(datapath) //exports Ncode and C code into a importable format in Ncode programs
+lib_data {
+Name: ""
+Creator: ""
+Desc: ""
+Type: nclm with/without C
+}
+func _tempvar {
+// variables that only exist in the functions and are deleted when finished
+}
+
+
+
+
+Ncanvas2D
+allow "Ncanvas2D" //similar to python "import" and C "include"
+
+ncanvas.text(font)
+
+ncanvas.create.screen(width, height) //0,0 is at the center. if a axis os odd the 0 coordinate of that axis is moved 1 pixel up/left
+
+ncanvas.draw.circle(x, y, radius, color, outlinewidth, outlinecolor)
+ncanvas.draw.polygon((lost of coordinates), color, outlinewidth, outlinecolor)
+ncanvas.draw.line(x1, y1, x2, y2, color, thickness)
+ncanvas.draw.text(font, text, x, y, outlinewidth, outlinecolor)
+
+ncanvas.getmousekey()
+ncanvas.getmousepos()
+
+ncanvas.fill(hex)
+ncanvas.update()
+
+
+
+Math
+allow "Math"
+
+math.sin()
+math.cos()
+math.tan()
+math.asin()
+math.acos()
+math.atan()
+math.derivative()
+math.integral(a, b, math)
+math.floor()
+math.ceil()
+math.round()
+math.abs()
+math.pi()
+math.sqrt()
+math.e()
+math.i()
+math.phi()
+math.ratio()
+
+Time:
+allow "Time"
+
+time.timestamp()
+time.timestamp.h()
+time.timestamp.m()
+time.timestamp.s()
+time.timestamp.d()
+time.timestamp.m()
+time.timestamp.y()
+time.sleep()
+time.framerate() //the users frame-rate
+
+BSort
+allow "BSort"
+
+bsort.sort(list)
+
+example:
+allow "time"
+func _start {
+  clear()
+  print("it is ")
+  print(time.timestamp())
+  time.sleep(time.framerate())
+}

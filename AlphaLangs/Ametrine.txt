@@ -1,0 +1,44 @@
+Ametrine
+
+print()
+
+for (i=1, 10, i++) {
+  print(i)
+}
+
+String list = ["a", "b", "c", "1","2","3","4","5","6"]
+for (i, list) {
+  print(i)
+}
+
+print("List: " + String(list))
+
+const Name = "Alice"
+
+type function name(param1, param2...) {
+    //type can be "Void"
+}
+
+if cond {
+
+} elif cond {
+
+} else {
+
+}
+
+while cond {
+
+}
+
+try {
+
+} except error {
+
+} except Error as e {
+
+} else {
+
+} finally {
+
+}

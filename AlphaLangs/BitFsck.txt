@@ -1,0 +1,11 @@
+BitFsck
+
+<program> ::= {<command>};
+<command> ::= "+"|"-"|">"|"<"|","|"."|"["{<command>}"]";
++ set bit to 1
+- set bit to 0
+> move pointer right
+< move pointer left
+, input
+. output
+[] loop while cell ≠ 0

@@ -1,0 +1,35 @@
+Khart - programming language for charts (Box, Flow, Pie, Line, Scatter)
+
+var = TABLE(a,b) #table with a rows and b columns
+
+var.APPEND(a) #appends a to table, starts at 0,0 1,0 ... 0,1 1,1 ...
+
+BOXKH(map)
+PIEKH(map)
+LINEKH(startx, list)
+SCATTERKH(list)
+FLOWKH(map)
+TEXT(text)
+
+#Examples
+BOXKH([
+    "Apples": 197,
+    "Oranges": 172,
+    "Bananas": 184
+])
+PIEKH([
+    "Apples": 197,
+    "Oranges": 172,
+    "Bananas": 184
+])
+LINEKH(0, [197, 172, 184])
+SCATTERKH([
+    [0,0],
+    [0,1],
+])
+FLOWKH([
+    "Start": FALSE,
+    "Output": "Start",
+    '"Hello, World!"': "Output",
+    "End": "Output"
+])

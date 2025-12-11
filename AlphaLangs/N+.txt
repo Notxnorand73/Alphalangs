@@ -1,0 +1,94 @@
+N+
+
+Comment ~comment
+
+Operations
+- 
++ 
+* 
+/ 
+^ power
+|| or
+&& and
+! Not
+… integers between (inclusive)
+% módulo
+
+Comparisons
+< > == =< >= != !> !<
+
+Control flow
+
+Instance:
+inst main[] {
+  ~code goes here
+}
+
+If-else if-else:
+inst main[] {
+  if (1==2) {
+    ~code
+  } else if (1==3) {
+    ~code
+  } else {
+    break ~exits highest block
+  }
+  return 0
+}
+~equalities/inequalities dont allow spaces
+Functions:
+inst name[params] {
+  return —
+}
+[type: name, type: name…]
+call name[params]
+
+Try-Except:
+try {
+
+} except (optional error) {
+  ~errors include 
+  ~typeError 
+  ~zeroDivisionError
+  ~indexError
+  ~integerLimit
+}
+Variables
+Creation:
+var int name = value
+var string name = “value” or ‘value’
+var bool name = value
+var array name = [] or {}
+var name = anything
+
+Modifying:
+set name = value ~can cause some errors
+
+Types
+int
+string
+bool
+[0, 1, 2, 3] list
+{zero = 0, one = 1} dictionary
+
+Methods:
+.lower
+.upper
+.split()
+.capitalize
+.append()
+.append[]
+.append{}
+.remove()
+.remove[]
+.remove{}
+.indexof()
+.index()
+
+I/O
+input ~single character
+getline
+print < text >
+print < text > newl
+print < text > newl < text > newl…
+print < text > < more text >…

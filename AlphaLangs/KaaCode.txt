@@ -1,0 +1,93 @@
+KaaCode
+
+KaaCode is a turing complete language designed by ARAE Corporation in 2725 designed for simplicity to write programs in syte based memory for the ARAE-1 operating system.
+
+Command	Command	ID(syte)
+Start	Kaa	000
+Load immediate	Mima	001
+Function	Kakae:	002
+Call function	Function name	003
+If	Us	004
+Jump	Nigasu:	005
+Halt	Nikka	010
+Reg1	Maku	011
+Reg2	Maru	012
+Reg3	Masu	013
+Reg4	Mavu	014
+RegG	Gusheik:	015
+Operation	Mima:	020
+Write	Kakae	021
+There are 20 registers:
+G1: reg1-4
+G2: reg1-4
+G3: reg1-4
+G4: reg1-4
+G5: reg1-4
+
+0	Miku
+1	Maku
+2	Maru
+3	Masu
+4	Mavu
+5	Manu
+6	Mimakumiku
+35	Mimanumanu
+36	Mumakumikumiku
+216	Memakumikumikumiku
+1296	Mimimakumikumikumikumiku
+
+Examples
+Start/End
+Kaa
+Program goes here
+Nikka
+
+Registers
+Kaa
+Maku //selects reg1
+Mima 2 //sets reg1 to 2
+Kakae //writes selected register
+Gusheik: 2 //moves to register page 2 (5-8)
+Nikka
+
+If statement
+Kaa
+Maku
+Mima 2
+Us = 1
+  Kakae
+Us  = 2
+  Kakae
+Nikka
+
+Operations
+Kaa
+Maku
+Mima 2
+Maru
+Mima 4
+Mima:+ //adds
+  Maku //input1
+  Maru //input2
+  Masu //output
+Masu
+Kakae //prints 2+4 which equals 12(8 in base 6)
+Nikka
+
+Functions
+Kaa
+Kakae: Print25 //functions are defined before their use
+  Maku
+  Mima 25 
+  Kakae
+
+Print25 //does the function Print25
+Nikka
+
+Miscellaneous 
+Kaa
+Maku
+Mima 3
+Kakae
+Nigasu 4 //jumps to the previous line aka line 4
+Nikka
